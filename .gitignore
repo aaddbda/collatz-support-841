@@ -1,0 +1,11 @@
+.lake/
+*.olean*
+*.ilean
+*.trace
+__pycache__/
+R113/.slot*
+R113/*.log
+R114/*.log
+R114/nanoda.json
+R114/proof.ndjson
+*.gz

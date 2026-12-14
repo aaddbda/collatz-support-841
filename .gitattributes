@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.bin binary
+R113/Rows*.lean linguist-generated=true
+R113/Verified.lean linguist-generated=true
