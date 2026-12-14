@@ -31,3 +31,11 @@ bash check.sh quick
 This checks the manifest and independently evaluates the 24 integer weight inequalities and 2,480,058 table inequalities. To check the universal conclusion, use the [Lean build and kernel replay](VERIFY.md).
 
 The proof uses Lean 4.35.0-rc2 and pinned Mathlib. Lean and Nanoda accepted the same export. The [evidence directory](evidence/) includes both exit records, binary hashes and the axiom report. The repository contains no experimental larger table or downstream coverage argument.
+
+## How this fits into the project
+
+[Inverse sections](https://github.com/aaddbda/collatz-explicit-density-e146/blob/b9e57be277b4b57945c6aac73bc6b503b7ba1424/research/DECLARATIONS.md) give full residue coverage at small common depth with a larger exponent budget. Here the total exponent grows linearly with D, every edge has a cap of 24 and all counted paths have the same total. [Finite mass estimates](https://github.com/aaddbda/collatz-explicit-density-e146/tree/9569824cafce327a90566e2019e303033025e632/research/FiniteMass) give a large good set. The size estimate here does not force an intersection with that set.
+
+For a different routing result at fixed precision, see Banthia’s [route_to_set](https://github.com/anotb/collatz-density-local/blob/11411b546e6fe269463730e0ff381ae435297b89/Level/Five/Sweep.lean#L95-L106). Its precision, path constraints and conclusion differ from the theorem above. The proof in this repository does not import that project.
+
+[Download the compressed proof export](https://github.com/aaddbda/collatz-support-841/releases/download/v1.0.0/proof.ndjson.gz) · [Release and checksums](https://github.com/aaddbda/collatz-support-841/releases/tag/v1.0.0)
