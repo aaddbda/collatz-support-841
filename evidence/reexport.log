@@ -1,0 +1,6 @@
+['Support113.checked', 'Support113.support841', 'Support113.project841', 'Support113.launch841']
+leanexport Final113 -- Support113.checked Support113.support841 Support113.project841 Support113.launch841 propext Classical.choice Quot.sound Quot Quot.mk Quot.lift Quot.ind Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam
+binary SHA256 c5bc1a10a21e22cbb3671d65987cdef2076833b14182d823ccb2153adf2fa954
+wall=31.13 RSS_KiB=2875020 exit=0
+Bytes 96656627 SHA256 d05949c5c9c883a0005983ee0e46fe47fdd9799895680c221d591d53d903d37b
+proof.ndjson: OK

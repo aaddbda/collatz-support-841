@@ -1,0 +1,4 @@
+24 exact weight inequalities passed
+tests 2480058 label numerators 881033 100000000 denominator 100000000
+minimum (integer slack,x,d) (364846326084, 500012, 6) equality count 0
+RSS_KiB=52668 wall=11.65 exit=0

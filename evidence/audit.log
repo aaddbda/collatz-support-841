@@ -1,0 +1,11 @@
+k11.bin SHA256 ef9cbcf4daaf4c9e592ea26ef9ddcfefa5d6c3e56cef26db2aea1f65133935b6
+{'exporter': {'name': 'lean4export', 'version': '3.1.0'}, 'format': {'version': '3.1.0'}, 'lean': {'githash': '11acb17ec6b07a8f9e9173e6845197929540936b', 'version': '4.35.0-rc2'}}
+export SHA256 d05949c5c9c883a0005983ee0e46fe47fdd9799895680c221d591d53d903d37b
+axioms ['Classical.choice', 'Quot.sound', 'propext']
+found theorem Support113.checked
+found theorem Support113.support841
+found theorem Support113.project841
+found theorem Support113.launch841
+2768 Holds intervals covering [0,531441), 2480058 unit/depth tests
+692 branches decoded, all 1240029 labels agree with k11.bin
+RSS_KiB=297944 wall=9.92 exit=0

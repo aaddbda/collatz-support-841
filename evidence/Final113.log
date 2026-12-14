@@ -1,0 +1,31 @@
+def Support113.SupportAt : ℕ → ℕ → Prop :=
+fun x D =>
+  ∃ j E A,
+    j ≤ 4 * D + 1 ∧
+      E < 11 * D ∧
+        (3 ^ D) ^ (841 / 1000) / (2 ^ 49 * ↑D) < ↑A.card ∧
+          ∀ u ∈ A, u < 3 ^ D ∧ ∃ z, z % 3 ^ D = u ∧ Walk x j E (1 + 3 * z)
+def Support113.ProjectAt : ℕ → ℕ → Prop :=
+fun x D =>
+  ∃ j E A,
+    j ≤ 2 ^ 169 + 1 ∧
+      E < 2 ^ 171 ∧
+        (3 ^ D) ^ (841 / 1000) / 2 ^ 216 < ↑A.card ∧ ∀ u ∈ A, u < 3 ^ D ∧ ∃ z, z % 3 ^ D = u ∧ Walk x j E (1 + 3 * z)
+def Support113.Launched : ℕ → Prop :=
+fun t =>
+  have H := (2 ^ 350 - 66195) / 4;
+  ∃ a x,
+    66190 + 3 * H ≤ a ∧
+      a ≤ 66195 + 3 * H ∧ 3 * x + 1 = 2 ^ a * t ∧ x % 2 = 1 ∧ x % 3 = 1 ∧ a + 2 ^ 171 < 2 ^ 350 ∧ ProjectAt x (2 ^ 167)
+inductive Support113.Walk : ℕ → ℕ → ℕ → ℕ → Prop
+number of parameters: 1
+constructors:
+Support113.Walk.nil : ∀ (x : ℕ), Walk x 0 0 x
+Support113.Walk.more : ∀ {x j e y a z : ℕ}, Walk x j e y → edge y a z → Walk x (j + 1) (e + a) z
+def Support113.edge : ℕ → ℕ → ℕ → Prop :=
+fun x a y => unit x ∧ unit y ∧ 1 ≤ a ∧ a ≤ 24 ∧ 3 * y + 1 = 2 ^ a * x
+'Support113.checked' depends on axioms: [propext, Quot.sound]
+'Support113.support841' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Support113.project841' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Support113.launch841' depends on axioms: [propext, Classical.choice, Quot.sound]
+peak_KiB=2918412 seconds=1.49 exit=0

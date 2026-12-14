@@ -1,0 +1,69 @@
+Bytes 96656627 SHA256 d05949c5c9c883a0005983ee0e46fe47fdd9799895680c221d591d53d903d37b
+Lean binary SHA256 9e36e955a251b1313c8eb5b7fa101282d51df109d34d8bb7c1cfdf51985aba29 leanchecker --silent --from-export R114/proof.ndjson
+Nanoda binary SHA256 8241c5e6baa29490aa118d382f97961b208ae730fdb96545c2abed74c9ece5a8 nanoda_bin R114/nanoda.json
+60 s, available MiB 24166 running ['Lean', 'Nanoda']
+Lean cpu s 59 rss MiB 356
+Nanoda cpu s 808 rss MiB 1754
+120 s, available MiB 24194 running ['Lean', 'Nanoda']
+Lean cpu s 119 rss MiB 346
+Nanoda cpu s 1623 rss MiB 1841
+180 s, available MiB 24165 running ['Lean', 'Nanoda']
+Lean cpu s 178 rss MiB 357
+Nanoda cpu s 2439 rss MiB 2147
+240 s, available MiB 24087 running ['Lean', 'Nanoda']
+Lean cpu s 237 rss MiB 354
+Nanoda cpu s 3253 rss MiB 1688
+300 s, available MiB 23921 running ['Lean', 'Nanoda']
+Lean cpu s 297 rss MiB 357
+Nanoda cpu s 4068 rss MiB 1982
+360 s, available MiB 24288 running ['Lean', 'Nanoda']
+Lean cpu s 356 rss MiB 355
+Nanoda cpu s 4882 rss MiB 1421
+420 s, available MiB 24122 running ['Lean', 'Nanoda']
+Lean cpu s 416 rss MiB 356
+Nanoda cpu s 5696 rss MiB 1843
+Nanoda exit 0 min available MiB 23692
+480 s, available MiB 26373 running ['Lean']
+Lean cpu s 475 rss MiB 357
+540 s, available MiB 26787 running ['Lean']
+Lean cpu s 535 rss MiB 357
+600 s, available MiB 26728 running ['Lean']
+Lean cpu s 595 rss MiB 359
+660 s, available MiB 26605 running ['Lean']
+Lean cpu s 655 rss MiB 360
+720 s, available MiB 26787 running ['Lean']
+Lean cpu s 714 rss MiB 359
+780 s, available MiB 26808 running ['Lean']
+Lean cpu s 774 rss MiB 358
+840 s, available MiB 26660 running ['Lean']
+Lean cpu s 834 rss MiB 357
+900 s, available MiB 26798 running ['Lean']
+Lean cpu s 893 rss MiB 359
+960 s, available MiB 26743 running ['Lean']
+Lean cpu s 953 rss MiB 357
+1020 s, available MiB 26607 running ['Lean']
+Lean cpu s 1013 rss MiB 356
+1080 s, available MiB 26120 running ['Lean']
+Lean cpu s 1072 rss MiB 357
+1140 s, available MiB 25980 running ['Lean']
+Lean cpu s 1132 rss MiB 359
+1200 s, available MiB 25745 running ['Lean']
+Lean cpu s 1192 rss MiB 358
+1260 s, available MiB 25931 running ['Lean']
+Lean cpu s 1251 rss MiB 358
+1320 s, available MiB 25905 running ['Lean']
+Lean cpu s 1311 rss MiB 357
+1380 s, available MiB 26013 running ['Lean']
+Lean cpu s 1371 rss MiB 277
+1440 s, available MiB 26103 running ['Lean']
+Lean cpu s 1430 rss MiB 357
+1500 s, available MiB 26091 running ['Lean']
+Lean cpu s 1490 rss MiB 358
+1560 s, available MiB 25979 running ['Lean']
+Lean cpu s 1550 rss MiB 358
+1620 s, available MiB 26024 running ['Lean']
+Lean cpu s 1610 rss MiB 357
+1680 s, available MiB 26017 running ['Lean']
+Lean cpu s 1669 rss MiB 358
+Lean exit 0 min available MiB 23692
+Both kernels accepted the same export d05949c5c9c883a0005983ee0e46fe47fdd9799895680c221d591d53d903d37b
