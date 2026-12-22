@@ -3,9 +3,12 @@ message: "If you use this Lean 4 formalization or certificate, please cite it as
 title: "Collatz inverse paths with a common length and exponent sum"
 type: software
 authors:
-  - name: "canary-kwch"
-version: "1.0.0"
-date-released: "2026-12-14"
+  - family-names: "Ke"
+    given-names: "Wangchaohong"
+    email: "kewangchaohong@gmail.com"
+    alias: "canary-kwch"
+version: "1.0.1"
+date-released: "2026-12-22"
 license: Apache-2.0
 repository-code: "https://github.com/aaddbda/collatz-support-841"
 url: "https://github.com/aaddbda/collatz-support-841"
