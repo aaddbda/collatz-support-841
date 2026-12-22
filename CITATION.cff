@@ -9,6 +9,7 @@ authors:
     alias: "canary-kwch"
 version: "1.0.1"
 date-released: "2026-12-22"
+doi: "10.5281/zenodo.25530581"
 license: Apache-2.0
 repository-code: "https://github.com/aaddbda/collatz-support-841"
 url: "https://github.com/aaddbda/collatz-support-841"
