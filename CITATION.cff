@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this Lean 4 formalization or certificate, please cite it as below."
+title: "Collatz inverse paths with a common length and exponent sum"
+type: software
+authors:
+  - name: "canary-kwch"
+version: "1.0.0"
+date-released: "2026-12-14"
+license: Apache-2.0
+repository-code: "https://github.com/aaddbda/collatz-support-841"
+url: "https://github.com/aaddbda/collatz-support-841"
+keywords:
+  - collatz
+  - lean4
+  - number-theory
+  - formal-verification
+  - computer-assisted-proof
